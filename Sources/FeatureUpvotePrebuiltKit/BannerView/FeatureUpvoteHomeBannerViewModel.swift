@@ -101,7 +101,7 @@ public final class FeatureUpvoteHomeBannerViewModel {
                 && [NSURLErrorNotConnectedToInternet, NSURLErrorTimedOut, NSURLErrorNetworkConnectionLost]
                 .contains(nsError.code)
             if isOffline {
-                logger.info("❌ Failed to load banner features: \(error)")
+                logger.info("Banner features not loaded: no connection or the request timed out. \(error)")
             } else {
                 logger.error("❌ Failed to load banner features: \(error)")
             }
